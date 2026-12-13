@@ -57,7 +57,7 @@ Program, farklı görevleri yerine getiren fonksiyonlara ayrılarak modüler bir
 - **sezar_sifre_coz(metin, anahtar):** Şifrelenmiş metni, negatif anahtar kullanarak eski hâline dönüştürür.
 - **ana_menu():** Programın ana menüsünü yönetir. Kullanıcının seçimine göre ilgili fonksiyonu çalıştırır ve programdan çıkış işlemini gerçekleştirir.
 
-- ## Proje ve Algoritma Açıklaması
+ ## Proje ve Algoritma Açıklaması
 
 ### Programın Genel Mimarisi
 
