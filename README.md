@@ -56,3 +56,23 @@ Program, farklı görevleri yerine getiren fonksiyonlara ayrılarak modüler bir
 - **sezar_sifrele(metin, anahtar):** Metindeki İngilizce harfleri verilen anahtar değerine göre kaydırarak şifreler. Boşlukları, noktalama işaretlerini ve Türkçe karakterleri değiştirmez.
 - **sezar_sifre_coz(metin, anahtar):** Şifrelenmiş metni, negatif anahtar kullanarak eski hâline dönüştürür.
 - **ana_menu():** Programın ana menüsünü yönetir. Kullanıcının seçimine göre ilgili fonksiyonu çalıştırır ve programdan çıkış işlemini gerçekleştirir.
+
+- ## Proje ve Algoritma Açıklaması
+
+### Programın Genel Mimarisi
+
+Program, kullanıcıya bir menü sunarak üç temel işlem gerçekleştirmektedir: ASCII dönüşümü, Sezar şifreleme ve Sezar şifre çözme. Her işlem ayrı fonksiyonlarla yönetilmiştir.
+
+### ASCII Dönüşümünün Çalışma Mantığı
+
+ASCII dönüşümünde Python'un `ord()` fonksiyonu kullanılır. Bu fonksiyon karakterlerin sayısal karşılığını verir. Elde edilen değer `format()` fonksiyonu ile 8 bitlik ikili gösterime dönüştürülür. ASCII standardında bulunmayan karakterler ayrıca belirtilir.
+
+### Sezar Şifreleme Algoritması
+
+Sezar şifrelemede İngilizce alfabedeki harfler, kullanıcının belirlediği anahtar kadar kaydırılır. Harflerin alfabe içindeki konumları hesaplanır ve `% 26` işlemi sayesinde alfabenin sonuna gelindiğinde başa dönülür.
+
+### Şifre Çözme Mantığı
+
+Şifre çözme işleminde aynı algoritma negatif anahtar kullanılarak uygulanır. Böylece şifrelenmiş harfler başlangıçtaki konumlarına döndürülür.
+
+Program, İngilizce alfabedeki büyük ve küçük harfleri işlerken Türkçe karakterleri, boşlukları ve noktalama işaretlerini korur.
