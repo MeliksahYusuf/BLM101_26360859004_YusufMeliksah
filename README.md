@@ -42,7 +42,7 @@ Program, kullanıcıdan alınan metinlerdeki karakterlerin ASCII değerlerini on
 2. Proje klasörünü Visual Studio Code ile açın.
 3. VS Code terminalini açın.
 4. Terminale aşağıdaki komutu yazın:
-    python main.py
+   python src/main.py
 5. Program açıldığında menüden yapmak istediğiniz işlemi seçin.
 
 
